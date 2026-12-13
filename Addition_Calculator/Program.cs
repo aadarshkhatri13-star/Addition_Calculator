@@ -4,7 +4,7 @@ class Program
 {
     static void Main(string[] args)
     {
-        Console.WriteLine("Addition Claculator");
+        Console.WriteLine("Addition Calculator");
 
         //Ask the user to enter the first number
         Console.Write("Enter the first number: ");
@@ -17,6 +17,7 @@ class Program
         int result = a + b;
 
         Console.WriteLine("The total is: " + result);
+        Console.WriteLine("Calculation finished.");
 
         Console.Read();
     }
